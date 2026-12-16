@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  min-height: 450px;
+  margin: 0;
+  background: #f3f5fa;
+  color: #202b42;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  padding: 16px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding: 16px;
+  background: #253b80;
+  color: white;
+  border-radius: 12px;
+}
+
+.header h1 {
+  margin: 0 0 5px;
+  font-size: 21px;
+}
+
+.header p {
+  margin: 0;
+  color: #dce5ff;
+  font-size: 12px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: 2px solid white;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.section {
+  margin-bottom: 14px;
+  padding: 14px;
+  background: white;
+  border: 1px solid #e2e7f0;
+  border-radius: 10px;
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  font-size: 15px;
+}
+
+.page-title {
+  margin-bottom: 5px;
+  font-size: 13px;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.domain {
+  margin-bottom: 10px;
+  color: #65728a;
+  font-size: 12px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.stat-card {
+  padding: 9px;
+  background: #f3f5fa;
+  border-radius: 7px;
+}
+
+.stat-label {
+  display: block;
+  margin-bottom: 4px;
+  color: #65728a;
+  font-size: 11px;
+}
+
+.stat-value {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.button {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 10px;
+  border: 0;
+  border-radius: 7px;
+  background: #3155a5;
+  color: white;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background: #253b80;
+}
+
+.button.secondary {
+  background: #e8edff;
+  color: #253b80;
+}
+
+.button.secondary:hover {
+  background: #d6e0ff;
+}
+
+.error {
+  margin-top: 8px;
+  color: #c62828;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.notes-list {
+  color: #65728a;
+  font-size: 12px;
+}
+
+.note-item {
+  margin-top: 9px;
+  padding: 10px;
+  background: #f3f5fa;
+  border-radius: 7px;
+}
+
+.note-domain {
+  margin-bottom: 5px;
+  color: #253b80;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.note-text {
+  margin-bottom: 8px;
+  color: #39445a;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.note-actions {
+  display: flex;
+  gap: 7px;
+}
+
+.note-actions button {
+  flex: 1;
+  padding: 7px;
+  border: 0;
+  border-radius: 5px;
+  background: #e1e8fa;
+  color: #253b80;
+  cursor: pointer;
+  font-size: 11px;
+}
+
+.note-actions button.delete {
+  background: #ffe8e8;
+  color: #b3261e;
+}

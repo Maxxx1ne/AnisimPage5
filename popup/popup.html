@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Page Lens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1>Page Lens</h1>
+        <p>Анализатор веб-страниц</p>
+      </div>
+      <span class="logo">PL</span>
+    </header>
+
+    <section class="section">
+      <h2>Статистика страницы</h2>
+      <div id="page-title" class="page-title">Загрузка...</div>
+      <div id="page-domain" class="domain"></div>
+      <div id="stats" class="stats">
+        <p>Получаем данные страницы...</p>
+      </div>
+      <div id="error" class="error"></div>
+    </section>
+
+    <section class="section">
+      <h2>Управление виджетом</h2>
+      <button id="toggle-widget" class="button secondary">Свернуть / развернуть виджет</button>
+      <button id="highlight-headings" class="button">Подсветить заголовки</button>
+      <button id="highlight-images" class="button">Подсветить изображения без alt</button>
+    </section>
+
+    <section class="section">
+      <h2>Заметки по доменам</h2>
+      <div id="notes-list" class="notes-list">
+        Загрузка заметок...
+      </div>
+    </section>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>
